@@ -2,19 +2,13 @@
 version: 0.2
 
 phases:
-  install:
-    runtime-versions:
-      java: corretto17
-    commands:
-      - echo "Installing build dependencies"
-
   build:
     commands:
-      - echo "Building Java Servlet application"
-      - echo "Verifying WAR file"
-      - ls -l target/ROOT.war
+      - echo "Checking generated WAR file"
+      - ls -l HelloEbs/target/Root.war
+      - echo "WAR file found successfully"
 
 artifacts:
-  base-directory: target
+  base-directory: HelloEbs/target
   files:
-    - ROOT.war
+    - Root.war
