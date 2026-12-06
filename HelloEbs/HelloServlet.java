@@ -28,7 +28,7 @@ public class HelloServlet extends HttpServlet {
 		// TODO Auto-generated method stub
 		response.setContentType("text/html");
 		PrintWriter pw=response.getWriter();
-		pw.println("<h1>Hello World</h1>");
+		pw.println("<h1>Hello World, EZlearn</h1>");
 	}
 
 	/**
